@@ -21,7 +21,7 @@ I enjoy cleaning datasets, exploring trends, creating interactive dashboards, an
 - **Python Data Analysis:** Exploring datasets, identifying trends, and generating insights.
 - **Business Intelligence:** Creating dashboards to communicate business performance and support decision-making.
 
-## 🔭 What I'm Working On
+## What I'm Working On
 
 - Building practical data analytics projects.
 - Creating interactive dashboards.
@@ -45,14 +45,6 @@ I'm interested in collaborating on:
 - Dashboard Development.
 - Open-source Data Projects.
 - Real-world data-driven problem-solving.
-
-## 💬 Ask Me About
-
-- Microsoft Excel
-- SQL
-- Power BI
-- Python for Data Analysis
-- Data Cleaning and Visualization
 
 ## Career Goals
 
