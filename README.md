@@ -1,5 +1,5 @@
 
-# Hi, I'm Cajetan Mary Ugochi 👋
+# Hi, I'm Cajetan Mary Ugochi 
 
 ### Aspiring Data Analyst | Excel | SQL | Power BI | Python
 
@@ -7,14 +7,14 @@ I'm an aspiring Data Analyst passionate about transforming raw data into meaning
 
 I enjoy cleaning datasets, exploring trends, creating interactive dashboards, and solving real-world business problems through data analysis.
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 - **Microsoft Excel:** Data Cleaning, Data Analysis, PivotTables, Charts, and Interactive Dashboards.
 - **SQL:** Data Querying, Filtering, Joins, Aggregations, and Data Manipulation.
 - **Power BI:** Data Visualization, Interactive Dashboards, Data Modelling, and DAX.
 - **Python:** Data Cleaning, Data Manipulation, and Exploratory Data Analysis (EDA).
 
-## 📊 Featured Projects
+## Featured Projects
 
 - **Retail Sales Analysis:** Analyzing sales transactions, customer behaviour, and product performance using SQL and Power BI.
 - **Excel Sales Dashboard:** Data cleaning, sales analysis, and interactive visualizations.
@@ -28,7 +28,7 @@ I enjoy cleaning datasets, exploring trends, creating interactive dashboards, an
 - Analyzing real-world datasets.
 - Improving my analytical and problem-solving skills.
 
-## 🌱 Currently Learning
+## Currently Learning
 
 - Advanced SQL Queries.
 - Power BI Data Modelling and DAX.
@@ -36,7 +36,7 @@ I enjoy cleaning datasets, exploring trends, creating interactive dashboards, an
 - Exploratory Data Analysis.
 - Data Storytelling and Business Intelligence.
 
-## 🤝 Let's Collaborate
+## Let's Collaborate
 
 I'm interested in collaborating on:
 
@@ -54,13 +54,13 @@ I'm interested in collaborating on:
 - Python for Data Analysis
 - Data Cleaning and Visualization
 
-## 🎯 Career Goals
+## Career Goals
 
 To grow as a Data Analyst, solve real-world problems using data, and help businesses make informed, data-driven decisions.
 
 I'm open to entry-level opportunities, remote opportunities, internships, collaborations, and continuous learning.
 
-## 📫 Connect With Me
+## Connect With Me
 
 - **Email:** woodr2913@gmail.com
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/mabel-racheal-13b700425/)
